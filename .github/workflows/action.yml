@@ -1,5 +1,8 @@
 name: basic workflow
-on: push
+on:
+  pull_request:
+    types: ["closed"]
+
 jobs:
   # Job 1: 린트 검사 작업 (build와 병렬로 실행됨)
   lint:
